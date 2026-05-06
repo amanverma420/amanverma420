@@ -1,57 +1,79 @@
-<h1 align="center">Hi 👋, I'm Aman Verma</h1>
-<h3 align="center">Full stack developer with experience in front-end and back-end development. Also a cybersecurity enthusiast with knowledge of OSINT, SOC operations, ethical hacking, and other related areas.</h3>
+<h1 align="center">🚀 Hi, I'm Aman Verma 👋</h1>
+<h3 align="center">Full Stack Developer | Cybersecurity Enthusiast | Problem Solver 💻🔐</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=amanverma420&label=Profile%20views&color=0e75b6&style=flat" alt="amanverma420" /> </p>
-
-- 🔭 I’m currently working on **LinkedIn clone**
-- 🌱 I’m currently learning **Ethical hacking and backend frameworks**
-- 📫 How to reach me: **amanv2225@gmail.com**
-- ⚡ Fun fact: **I once implemented a Big Integer library in C++ just for fun — and it worked better than my calculator!**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/amanverma420" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin" height="30" width="40" /></a>
-<a href="https://leetcode.com/u/amanv2225/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="leetcode" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/amanvkcy4/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="gfg" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=amanverma420&color=blue&style=for-the-badge" alt="Profile Views">
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
+## 🌟 About Me  
+- 🎓 Passionate about **Full Stack Development & Cybersecurity**
+- 🔭 Currently working on **LinkedIn Clone**
+- 🌱 Learning **Ethical Hacking & Backend Frameworks**
+- 🛡️ Cybersecurity enthusiast with knowledge of:
+  - OSINT
+  - SOC Operations
+  - Ethical Hacking
+  - Network Security
+- 💻 Love building scalable web applications & solving DSA problems
+- ⚡ Fun fact:  
+  **"I once implemented a Big Integer library in C++ just for fun — and it worked better than my calculator!" 😆**
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" alt="android" width="40" height="40" style="margin: 10px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="c" width="40" height="40" style="margin: 10px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40" style="margin: 10px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40" style="margin: 10px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40" style="margin: 10px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" alt="flutter" width="40" height="40" style="margin: 10px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="git" width="40" height="40" style="margin: 10px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="html" width="40" height="40" style="margin: 10px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="java" width="40" height="40" style="margin: 10px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40" style="margin: 10px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="linux" width="40" height="40" style="margin: 10px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40" style="margin: 10px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40" style="margin: 10px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="nodejs" width="40" height="40" style="margin: 10px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="python" width="40" height="40" style="margin: 10px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40" style="margin: 10px;"/>
+💡 I enjoy exploring new technologies, building impactful projects, and continuously improving my development & security skills.  
+🌍 Open to collaborations, internships, and exciting opportunities!
+
+## 🛠 Tech Stack  
+
+<p align="center">
+  <img 
+    src="https://skillicons.dev/icons?i=android,c,cpp,css,express,flutter,git,html,java,js,linux,mongodb,mysql,nodejs,python,react&perline=8" 
+    alt="Tech Stack"
+  />
+</p>
+
+## 📊 GitHub Stats  
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=amanverma420&show_icons=true&theme=tokyonight&hide_border=true" width="48%">
+  
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=amanverma420&layout=compact&theme=tokyonight&hide_border=true" width="48%">
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=amanverma420&theme=tokyonight&hide_border=true" width="70%">
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=amanverma420&theme=tokyonight" width="90%">
 </p>
 
 ---
 
-### 📊 GitHub Stats:
+## 🌐 Connect With Me  
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=amanverma420&show_icons=true&theme=tokyonight&count_private=true" alt="GitHub Stats" />
+  
+  <a href="https://github.com/amanverma420" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=white">
+  </a>
+
+  <a href="https://linkedin.com/in/amanverma420" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
+  </a>
+
+  <a href="https://leetcode.com/u/amanv2225/" target="_blank">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black">
+  </a>
+
+  <a href="https://auth.geeksforgeeks.org/user/amanvkcy4/" target="_blank">
+    <img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white">
+  </a>
+
 </p>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=amanverma420&theme=tokyonight" alt="GitHub Streak" />
-</p>
+## 🎯 Quote I Believe In  
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=amanverma420&layout=compact&theme=tokyonight" alt="Top Languages" />
-</p>
+> **_"The point is not only to understand code, but to use it to change the world."_** 🌍
 
----
 
-> “The point is not only to understand code, but to use it to change the world.”  
+<h3 align="center">⭐ Thanks for visiting my profile! ⭐</h3>
+<h4 align="center">Let's connect and build something amazing together 🤝</h4>
