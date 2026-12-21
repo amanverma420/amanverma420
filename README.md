@@ -7,7 +7,6 @@
 
 ## 🌟 About Me  
 - 🎓 Passionate about **Full Stack Development & Cybersecurity**
-- 🔭 Currently working on **LinkedIn Clone**
 - 🌱 Learning **Ethical Hacking & Backend Frameworks**
 - 🛡️ Cybersecurity enthusiast with knowledge of:
   - OSINT
