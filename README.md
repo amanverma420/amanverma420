@@ -1,30 +1,28 @@
 <h1 align="center">🚀 Hi, I'm Aman Verma 👋</h1>
-<h3 align="center">Full Stack Developer | Cybersecurity Enthusiast | Problem Solver 💻🔐</h3>
+<h3 align="center">Software Engineer | Big Data & Distributed Systems | Full Stack Development | Cybersecurity Enthusiast 💻🔐</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=amanverma420&color=blue&style=for-the-badge" alt="Profile Views">
 </p>
 
 ## 🌟 About Me  
-- 🎓 Passionate about **Full Stack Development & Cybersecurity**
-- 🌱 Learning **Ethical Hacking & Backend Frameworks**
-- 🛡️ Cybersecurity enthusiast with knowledge of:
-  - OSINT
-  - SOC Operations
-  - Ethical Hacking
-  - Network Security
-- 💻 Love building scalable web applications & solving DSA problems
+- 🎓 Passionate about **Software Engineering, Big Data & Cybersecurity**
+- 🌱 Learning **Hadoop, Spark (PySpark), Hive, Kafka, Airflow & Distributed Systems**
+- 🔧 Building with **MERN**
+- 🛡️ Cybersecurity enthusiast, practising on TryHackMe and involved with COEP Cybercell:
+- 🧠 Sharpening **DSA in C++** and core CS
+- 💻 Love building scalable applications & solving DSA problems
 - ⚡ Fun fact:  
   **"I once implemented a Big Integer library in C++ just for fun — and it worked better than my calculator!" 😆**
 
-💡 I enjoy exploring new technologies, building impactful projects, and continuously improving my development & security skills.  
-🌍 Open to collaborations, internships, and exciting opportunities!
+💡 I enjoy exploring new technologies (currently AI/ML and Generative AI), building impactful projects, and continuously improving my engineering & security skills.  
+🌍 Open to collaborations and exciting opportunities!
 
 ## 🛠 Tech Stack  
 
 <p align="center">
   <img 
-    src="https://skillicons.dev/icons?i=android,c,cpp,css,express,flutter,git,html,java,js,linux,mongodb,mysql,nodejs,python,react&perline=8" 
+    src="https://skillicons.dev/icons?i=c,cpp,java,python,js,html,css,react,nextjs,nodejs,express,spring,mongodb,mysql,kafka,docker,linux,bash,git,gcp,azure,android,flutter&perline=8" 
     alt="Tech Stack"
   />
 </p>
@@ -51,10 +49,6 @@
 
 <p align="center">
   
-  <a href="https://github.com/amanverma420" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=white">
-  </a>
-
   <a href="https://linkedin.com/in/amanverma420" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
   </a>
