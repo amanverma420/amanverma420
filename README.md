@@ -1,22 +1,29 @@
 <h1 align="center">🚀 Hi, I'm Aman Verma 👋</h1>
-<h3 align="center">Software Engineer | Big Data & Distributed Systems | Full Stack Development | Cybersecurity Enthusiast 💻🔐</h3>
+<h3 align="center">Software Engineer | Learning Big Data | Into Web Dev & Cybersecurity</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=amanverma420&color=blue&style=for-the-badge" alt="Profile Views">
 </p>
 
 ## 🌟 About Me  
-- 🎓 Passionate about **Software Engineering, Big Data & Cybersecurity**
-- 🌱 Learning **Hadoop, Spark (PySpark), Hive, Kafka, Airflow & Distributed Systems**
-- 🔧 Building with **MERN**
-- 🛡️ Cybersecurity enthusiast, practising on TryHackMe and involved with COEP Cybercell:
-- 🧠 Sharpening **DSA in C++** and core CS
-- 💻 Love building scalable applications & solving DSA problems
-- ⚡ Fun fact:  
-  **"I once implemented a Big Integer library in C++ just for fun — and it worked better than my calculator!" 😆**
 
-💡 I enjoy exploring new technologies (currently AI/ML and Generative AI), building impactful projects, and continuously improving my engineering & security skills.  
-🌍 Open to collaborations and exciting opportunities!
+I like building things for the web and figuring out how they can be broken (so I can secure them better).
+
+- Right now I'm learning Hadoop, Spark, Hive, Kafka and Airflow, and how distributed systems actually work
+- Most of my web projects are on the MERN stack
+- I practise security on TryHackMe and I'm involved with COEP Cybercell
+- I solve DSA problems in C++ and keep going back to my core CS subjects
+- Lately I've been curious about AI/ML and Generative AI too
+- Fun fact: I once wrote a Big Integer library in C++ just for fun, and it worked better than my calculator 😆
+
+If you're building something interesting or have an opportunity in mind, feel free to reach out.
+
+## Things I've Been Building  
+
+- **CodeArena**: a multiplayer competitive coding platform
+- **ChatterBox AI**: an AI-powered chat app
+- **MultiCart**: an e-commerce app made with Next.js, Stripe, Cloudinary and Gemini
+- **QuantumGuard**: a project mixing quantum computing and cybersecurity
 
 ## 🛠 Tech Stack  
 
@@ -68,5 +75,5 @@
 > **_"The point is not only to understand code, but to use it to change the world."_** 🌍
 
 
-<h3 align="center">⭐ Thanks for visiting my profile! ⭐</h3>
-<h4 align="center">Let's connect and build something amazing together 🤝</h4>
+<h3 align="center">⭐ Thanks for stopping by! ⭐</h3>
+<h4 align="center">Say hi if you want to build something together 🤝</h4>
